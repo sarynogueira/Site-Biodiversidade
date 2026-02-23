@@ -1,0 +1,26 @@
+body{
+	font-family: Arial, sans-serif;
+	background-color: orange;
+	margin: 0;
+}
+nav{
+	background-color: green;
+	padding: 15px;
+	margin-left: 700px;
+
+}
+nav a:hover{
+	padding: 10px 20px 40px;
+}
+nav a{
+	color: red;
+	margin: 0 15px;
+	text-decoration: none;
+	font-weight: bold;
+}
+footer{
+	background-color: black;
+	color: white;
+	text-align: center;
+	padding: 10px;
+}
